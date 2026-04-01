@@ -1,0 +1,52 @@
+[
+  {
+    "id": "theAIsearch",
+    "handle": "@theAIsearch",
+    "name": "AI Search",
+    "subscribers": "64.8만명",
+    "videos": "434개",
+    "description": "Making AI easy to understand for everyone. Subscribe to stay on top of the latest AI news, trends, and tools!",
+    "url": "https://www.youtube.com/@theAIsearch",
+    "avatar": "images/ai_search.png"
+  },
+  {
+    "id": "mreflow",
+    "handle": "@mreflow",
+    "name": "Matt Wolfe",
+    "subscribers": "92.3만명",
+    "videos": "640개",
+    "description": "Sifting through all the AI noise to share what actually matters - New videos every Friday.",
+    "url": "https://www.youtube.com/@mreflow",
+    "avatar": "images/matt_wolfe.png"
+  },
+  {
+    "id": "jocoding",
+    "handle": "@jocoding",
+    "name": "조코딩 JoCoding",
+    "subscribers": "72.8만명",
+    "videos": "2.2천개",
+    "description": "누구나 배울 수 있는 쉬운 코딩 채널을 만들어가는 조코딩입니다. 프로그래밍에 대해 아무것도 모르시는 분들도...",
+    "url": "https://www.youtube.com/@jocoding",
+    "avatar": "images/jocoding.png"
+  },
+  {
+    "id": "SkillLeapAI",
+    "handle": "@SkillLeapAI",
+    "name": "Skill Leap AI",
+    "subscribers": "32.3만명",
+    "videos": "338개",
+    "description": "Stay on the cutting edge of AI!",
+    "url": "https://www.youtube.com/@SkillLeapAI",
+    "avatar": "images/skill_leap.png"
+  },
+  {
+    "id": "aiadvantage",
+    "handle": "@aiadvantage",
+    "name": "The AI Advantage",
+    "subscribers": "43.1만명",
+    "videos": "710개",
+    "description": "Practical AI Tutorials & Weekly Updates You'll Actually Use.",
+    "url": "https://www.youtube.com/@aiadvantage",
+    "avatar": "images/ai_advantage.png"
+  }
+]
